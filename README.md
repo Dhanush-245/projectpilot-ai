@@ -4,6 +4,7 @@
 > *Turn ideas into structured architecture, actionable roadmaps, and context-aware intelligence powered by Gemini and Cloud Run.*
 
 - **Live Cloud Run application:** https://projectpilot-ai-446787300680.asia-southeast1.run.app/
+  - Status on 2026-12-07: this link returned HTTP 500.
 - **Feature walkthrough:** [`demo/projectpilot-final-demo.mp4`](demo/projectpilot-final-demo.mp4)
 
 ---
